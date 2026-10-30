@@ -1,39 +1,60 @@
-# 💻 Tech Repair Landing Page
 
-Landing page desenvolvida para simular os serviços de uma empresa de assistência técnica em computadores, com foco em conversão de visitantes em clientes.
+# Tech Repair
 
-## 🚀 Sobre o projeto
+Landing page de uma assistência técnica de computadores, desenvolvida como projeto de prática em desenvolvimento web.
 
-Este projeto foi criado com o objetivo de praticar a construção de interfaces modernas e responsivas, aplicando conceitos de UX/UI e organização de layout.
+A proposta foi criar uma página para apresentar os serviços da empresa, facilitar a navegação e oferecer um espaço para contato com possíveis clientes.
 
-Durante o desenvolvimento, busquei estruturar a página de forma estratégica, pensando na jornada do usuário — desde a apresentação dos serviços até o contato.
+## Sobre o projeto
 
-## ✨ Funcionalidades
+O site foi construído com HTML, CSS e JavaScript, sem utilizar frameworks.
 
-- Seção de apresentação de serviços
-- Destaque de benefícios para o cliente
-- Layout responsivo (mobile-first)
-- Design moderno com foco em conversão
-- Estrutura organizada e sem frameworks
+Durante o desenvolvimento, trabalhei na estrutura das seções, na responsividade para dispositivos móveis e em algumas interações com JavaScript.
 
-## 🧠 Tecnologias utilizadas
+## Funcionalidades
+
+- Menu de navegação adaptado para dispositivos móveis
+- Apresentação dos serviços de assistência técnica
+- Seção de depoimentos
+- Formulário com validação de nome, e-mail e mensagem
+- Alternância entre tema claro e escuro
+- Navegação com rolagem suave
+- Cabeçalho com comportamento durante a rolagem
+
+## Tecnologias
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript
 
-## 🎯 Objetivo
+## Estrutura do projeto
 
-Desenvolver uma landing page com aparência profissional, focada em usabilidade e conversão, simulando um cenário real de negócio.
+```text
+tech-repair-landing/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
-## 🔗 Acesse o projeto
+## Como executar
 
-👉 https://pedrohenriquedev-lab.github.io/tech-repair-landing/
+1. Clone este repositório ou faça o download dos arquivos.
+2. Abra a pasta do projeto.
+3. Execute o arquivo `index.html` no navegador.
 
-## 💻 Código
+Não é necessário instalar dependências ou configurar um servidor para visualizar a página.
 
-👉 https://github.com/pedrohenriquedev-lab/tech-repair-landing
+## Observação sobre o formulário
 
-## 👨‍💻 Autor
+O formulário possui validação com JavaScript e apresenta um retorno visual após o preenchimento. Atualmente, ele não está conectado a um serviço de envio ou banco de dados.
+
+## Acesse o projeto
+
+**Site:** https://pedrohenriquedev-lab.github.io/tech-repair-landing/
+
+**Repositório:** https://github.com/pedrohenriquedev-lab/tech-repair-landing
+
+## Autor
 
 Pedro Henrique
